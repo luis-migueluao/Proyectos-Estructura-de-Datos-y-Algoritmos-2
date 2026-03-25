@@ -1,0 +1,23 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  background-color: rgba(213, 251, 249, 0.507);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+  gap: 10px;
+}
+
+input {
+  padding: 6px;
+}
+
+button {
+  margin-left: 10px;
+  padding: auto;
+  cursor: pointer;
+}
